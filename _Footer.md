@@ -1,0 +1,2 @@
+The Text seen in these pages is licensed by the OpenDungeons Team under the [CC-BY-SA 3.0 License](https://creativecommons.org/licenses/by-sa/3.0/).  
+The code seen here is licensed under the [Public Domain/CC0](https://creativecommons.org/choose/zero/) terms.
