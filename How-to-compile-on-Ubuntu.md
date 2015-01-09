@@ -3,7 +3,7 @@
 First of all, we need some tools to build Open Dungeons. We will also need them to build CEGUI (version 0.8.3 is not available with Ubuntu as a library).
 `sudo apt-get install g++`  
 `sudo apt-get install cmake`  
-`sudo apt-get install git```  
+`sudo apt-get install git`  
 `sudo apt-get install subversion`
 
 In this howto, we will not compile the needed libraries. We will install the packages available. If you prefer, you can build them yourself.
