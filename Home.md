@@ -10,5 +10,3 @@ OpenDungeons is an open source, real time strategy game sharing game elements wi
 | Rooms  | How to make an icon  | Report bugs | 
 | Spells  | Nothing  | The material system | Team work guidelines |
 | Research Tree  |   | Some technical info about the code |
-
-Are you unsure of how to refere to a specific subject? Have a look at the [[OpenDungeons Terminology|Terminology]]. 
