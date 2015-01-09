@@ -36,7 +36,7 @@ The current dependencies used for any OS are:
   * SFML - Version 2.x
   * OpenAL (Required by SFML)
 
-- Included in the repository (in ''dependencies/''):
+- Included in the repository (in ```dependencies/```):
   * AngelScript
   * TinyGetText
 
@@ -46,7 +46,7 @@ None in particular.
 
 ###Windows
 
-- Included in the repository (in ''dependencies/''):
+- Included in the repository (in ```dependencies/```):
   * pthread is needed for Windows only.
 
 
