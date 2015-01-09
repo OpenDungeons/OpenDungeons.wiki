@@ -10,7 +10,7 @@ You should be able to accomplish all of this, of course, but only if you are abl
 
 But alas, beware, the Light Gods and their feathered servants dont like you messing with their favourite human-playthings…
 
-# Human heroes
+## Human heroes
 
 As a noble master of your people, you can let the unholy claim your territory and shall put an end to this minor and unelegant threat on your land. Despite the loathing of getting on your enemy's dark underground burrow, digging through the dirt to uncover his obnoxious hole and put those weaklings to the holy torch, you shall bring divine punishment to those evil things whatever the cost of your servant's lives.
 Go forward my noble friend, your vassals are in need of your high and, I shall even say, so humble wisdom...
