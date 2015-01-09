@@ -1,83 +1,79 @@
 #Linux how-to compile - Ubuntu 14.04
 
 First of all, we need some tools to build Open Dungeons. We will also need them to build CEGUI (version 0.8.3 is not available with Ubuntu as a library).
-```sudo apt-get install g++```  
-```sudo apt-get install cmake```  
-```sudo apt-get install git```  
-```sudo apt-get install subversion```
+`sudo apt-get install g++`  
+`sudo apt-get install cmake`  
+`sudo apt-get install git```  
+`sudo apt-get install subversion`
 
 In this howto, we will not compile the needed libraries. We will install the packages available. If you prefer, you can build them yourself.
 
 ###OIS
-```sudo apt-get install libois-dev```
+`sudo apt-get install libois-dev`
 
 ###OGRE
-```sudo apt-get install libogre-1.9-dev```
+`sudo apt-get install libogre-1.9-dev`
 
 ###libexpat (for cegui xml parser)
-```sudo apt-get install libexpat-dev```
+`sudo apt-get install libexpat-dev`
 
 ###libfreetype
-```sudo apt-get install libfreetype6-dev```
+`sudo apt-get install libfreetype6-dev`
 
 ###CEGUI
 CEGUI 0.8.3 is not available. We need to download it and compile it : <http://cegui.org.uk/download>
 
 First, download CEGUI dependencies and CEGUI sources. The current version is: 0.8.3
-untar it in: ```/usr/local```  
-```cd /usr/local```  
-```sudo tar xvzf /home/user/cegui-8.3.0.tar.gz```  
-```cd cegui-8.3.0```  
-```sudo cmake .```
+untar it in: `/usr/local`  
+`cd /usr/local`  
+`sudo tar xvzf /home/user/cegui-8.3.0.tar.gz`  
+`cd cegui-8.3.0`  
+`sudo cmake .`
 
 Check that CEGUI_HAS_FREETYPE is set :
-```grep CEGUI_HAS_FREETYPE CMakeCache.txt```
+`grep CEGUI_HAS_FREETYPE CMakeCache.txt`
 
 In my case, it is not (like the other freetype files). So, let's set them manually.
 
-```sudo cmake -DCEGUI_HAS_FREETYPE=ON -DFREETYPE_H_PATH_ft2build=/usr/include/freetype2/ -DFREETYPE_H_PATH_ftconfig=/usr/include/freetype2/ -DFREETYPE_LIB=/usr/lib/i386-linux-gnu/libfreetype.so .```
+`sudo cmake -DCEGUI_HAS_FREETYPE=ON -DFREETYPE_H_PATH_ft2build=/usr/include/freetype2/ -DFREETYPE_H_PATH_ftconfig=/usr/include/freetype2/ -DFREETYPE_LIB=/usr/lib/i386-linux-gnu/libfreetype.so .`
 
-```sudo make```  
-```sudo make install```
+`sudo make`  
+`sudo make install`
 
-If you want CMake to find CEGUI, you need to set ''CEGUIDIR'' to the path where you installed CEGUI. In my case:
-```export CEGUIDIR=/usr/local/cegui-8.3.0```
+If you want CMake to find CEGUI, you need to set `CEGUIDIR` to the path where you installed CEGUI. In my case:
+`export CEGUIDIR=/usr/local/cegui-8.3.0`
 
 ###SFML
-```sudo apt-get install libsfml-dev```
+`sudo apt-get install libsfml-dev`
 
 ###OpenAl
-```sudo apt-get install libopenal-dev```
+`sudo apt-get install libopenal-dev`
 
 ###And OpenDungeons itself!
 Now, we have all the needed libraries.
 
-```mkdir dev```  
-```cd dev```  
+`mkdir dev`  
+`cd dev`  
 
 Let's get the sources (including game-data):  
-```git clone -b development https://github.com/OpenDungeons/OpenDungeons.git src-od```
+`git clone -b development https://github.com/OpenDungeons/OpenDungeons.git src-od`
 
-```cd src-od```
+`cd src-od`
 
-If you had set ```CEGUIDIR```, CMake should find what it needs alone:  
-```cmake -DCMAKE_CXX_FLAGS=-std=gnu++11 .```
+If you had set `CEGUIDIR`, CMake should find what it needs alone:  
+`cmake -DCMAKE_CXX_FLAGS=-std=gnu++11 .`
 
-If you didn't set ```CEGUIDIR```, you can force CMake parameters:  
-```cmake -DCEGUI_LIBRARY_REL=/usr/local/cegui-0.8.3/lib/libCEGUIBase-0.so -DCEGUI_OGRE_LIBRARY_REL=/usr/local/cegui-0.8.3/lib/libCEGUIOgreRenderer-0.so -DCEGUI_INCLUDE_DIR=/usr/local/cegui-0.8.3/cegui/include/ -DCMAKE_CXX_FLAGS=-std=gnu++11 .```
+If you didn't set `CEGUIDIR`, you can force CMake parameters:  
+`cmake -DCEGUI_LIBRARY_REL=/usr/local/cegui-0.8.3/lib/libCEGUIBase-0.so -DCEGUI_OGRE_LIBRARY_REL=/usr/local/cegui-0.8.3/lib/libCEGUIOgreRenderer-0.so -DCEGUI_INCLUDE_DIR=/usr/local/cegui-0.8.3/cegui/include/ -DCMAKE_CXX_FLAGS=-std=gnu++11 .`
 
 Now, let's compile the game:  
-```
-make
-```
+`make`
 
-We need to set the path to OpenGl renderer (RenderSystem_GL.so). In my case, it is: ```/usr/lib/i386-linux-gnu/OGRE-1.9.0```  
-Edit ```plugins.cfg``` and ```plugins_d.cfg```.  
-Line 4 => ```PluginFolder=/usr/lib/i386-linux-gnu/OGRE-1.9.0```
+We need to set the path to OpenGl renderer (RenderSystem_GL.so). In my case, it is: `/usr/lib/i386-linux-gnu/OGRE-1.9.0`  
+Edit `plugins.cfg` and `plugins_d.cfg`.  
+Line 4 => `PluginFolder=/usr/lib/i386-linux-gnu/OGRE-1.9.0`
 
 That's it, you can play by typing from the source root directory:  
-```
-./opendungeons
-```
+`./opendungeons`
 
 Enjoy :-D
