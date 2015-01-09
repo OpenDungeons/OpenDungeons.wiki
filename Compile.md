@@ -18,7 +18,7 @@ More detailed compile instructions:
 
 ###Windows
 
-  * [[how_to_compile_using_msvc_2012|How to compile using MSVC Express 2012+]]
+  * [[How to compile using MSVC Express 2012+]]
   * [[How to compile using MingW tools]]
 
 
