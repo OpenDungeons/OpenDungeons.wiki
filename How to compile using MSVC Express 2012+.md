@@ -1,5 +1,3 @@
-#How-to compile OpenDungeons using Microsoft Visual Studio Express
-
 Under windows, Ogre 1.9 is not downloadable as a library at the time I'm writing. It has to be compiled. Finding Boost libraries (required to compile Ogre) is also not that easy.
 That's why we will download all the sources and compile everything.
 
