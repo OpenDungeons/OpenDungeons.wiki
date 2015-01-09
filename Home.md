@@ -8,5 +8,5 @@ OpenDungeons is an open source, real time strategy game sharing game elements wi
 | [[Gameplay|Gameplay]]  | [[Mod creature data|CreaturesData]]  | [[How to compile|Compile]] |
 | [[Creatures]]  | [How to create models](http://forum.freegamedev.net/viewtopic.php?f=38&t=4984)  | [[Code guidelines|CodeGuidelines]] |
 | [[Rooms]]  | [[How to make an icon|How-to-make-an-icon-in-OD-style]]  | [Report bugs](https://github.com/OpenDungeons/OpenDungeons/issues) | 
-| [[Spells]]  |  | [[The material system|Materials]] | [[Team guidelines|TeamGuidelines]] |
+| [[Spells]]  |  | [[The material system|Ogre-Material-system]] | [[Team guidelines|TeamGuidelines]] |
 | [[Research Tree]]  |   | [[Some technical info about the code|CodeArchAndPhilosophy]] |
