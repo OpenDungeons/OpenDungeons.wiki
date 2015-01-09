@@ -66,14 +66,18 @@ If you had set ```CEGUIDIR```, CMake should find what it needs alone:
 If you didn't set ```CEGUIDIR```, you can force CMake parameters:  
 ```cmake -DCEGUI_LIBRARY_REL=/usr/local/cegui-0.8.3/lib/libCEGUIBase-0.so -DCEGUI_OGRE_LIBRARY_REL=/usr/local/cegui-0.8.3/lib/libCEGUIOgreRenderer-0.so -DCEGUI_INCLUDE_DIR=/usr/local/cegui-0.8.3/cegui/include/ -DCMAKE_CXX_FLAGS=-std=gnu++11 .```
 
-Now, lets compile the game:  
-```make```
+Now, let's compile the game:  
+```
+make
+```
 
 We need to set the path to OpenGl renderer (RenderSystem_GL.so). In my case, it is: ```/usr/lib/i386-linux-gnu/OGRE-1.9.0```  
 Edit ```plugins.cfg``` and ```plugins_d.cfg```.  
 Line 4 => ```PluginFolder=/usr/lib/i386-linux-gnu/OGRE-1.9.0```
 
 That's it, you can play by typing from the source root directory:  
-```./opendungeons```
+```
+./opendungeons
+```
 
 Enjoy :-D
