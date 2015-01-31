@@ -109,7 +109,7 @@ With Visual Studio 2013, to use std::min/std::max, you need to include <algorith
 At the beginning of both files, you need to add
 #include <algorithm>
 
-Note that at the time I'm writing, cegui 8.4 is available and changing the files might not be needed.
+Note that at the time I'm writing, cegui 8.4 is available and I don't know if changing the files is also needed.
 
 Then, you can open CMake gui and change:  
 Where the source code is: `C:/devMSVS/cegui-0.8.3`  
