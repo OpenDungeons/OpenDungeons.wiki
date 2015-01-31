@@ -158,6 +158,7 @@ To help CMake find SFML easily, create an environment variable:
 ### OpenAL
 In previous versions of Visual c++, some math routines were missing (round, fmin, fmax) and they were added in OpenAL code. Because those functions were added in Visual C++ 2013, you need to remove the path. Open the file:
 - utils/makehrtf.c
+
 Remove the code (line 727):
 ```
 // Provide missing math routines for MSVC.
