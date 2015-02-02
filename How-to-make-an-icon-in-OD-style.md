@@ -12,10 +12,10 @@ The icon there are in white with a black background. The goal is to turn the bla
 __**- In The Gimp:**__
 
 **- Make sure the icon is in the right color mode (Select RGB).**
-<img src="https://github.com/OpenDungeons/OpenDungeons/wiki/images/1_set_mode.png" width="100" alt="" />
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/1_set_mode.png" width="100" alt="" />
 
 **- Remove the black.**
-<img src="https://github.com/OpenDungeons/OpenDungeons/wiki/images/2_remove_background.png" width="200" alt="" />
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/2_remove_background.png" width="200" alt="" />
 Select _‘Colors’ -> ‘Color to Alpha’_. In the new window, there is a color picker. Select the black color in it, and then select ok on the main Color to alpha window.
 
 This will remove the black background without breaking the white outline. (We’re lucky, any other color than white would not have worked the same.)
