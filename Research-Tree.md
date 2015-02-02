@@ -1,6 +1,6 @@
 # Research Tree
 
-http://opendungeons.sourceforge.net/wiki/doku.php?id=the_paths No Research tree in 0.4.9
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/todo.png" alt="" align="left" /> No Research tree in 0.4.9
 
 Planned for 0.5.0:
 The Research tree is a window telling you what unlocked skills are available.
