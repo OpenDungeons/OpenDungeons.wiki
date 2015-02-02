@@ -24,7 +24,7 @@ More detailed compile instructions:
 
 ###Mac OSX
 
-__TODO__
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/todo.png" alt="" />
 
 ##Dependencies
 
@@ -52,4 +52,4 @@ None in particular.
 
 ###Mac OSX
 
-__TODO__
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/todo.png" alt="" />
