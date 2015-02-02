@@ -1,6 +1,6 @@
 # Spells
 
-__NOTYET__ No spells in 0.4.9
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/todo.png" align="left" alt="" /> No spells in 0.4.9
 
 Spells planned for 0.5.0 atm:
 
