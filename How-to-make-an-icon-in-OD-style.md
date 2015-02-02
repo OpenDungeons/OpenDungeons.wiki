@@ -7,12 +7,12 @@ For instance, go to http://game-icons.net, and select your favourite one. I sele
 
 The icon there are in white with a black background. The goal is to turn the black part into a transparent background, and turn the white part into some red-metallic looking stuff.
 
-<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/divided-spiral.png" alt="Sample Icon" width="100" />
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/divided-spiral.png" alt="Sample Icon" height="100" />
 
 __**- In The Gimp:**__
 
 **- Make sure the icon is in the right color mode (Select RGB).**
-<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/1_set_mode.png" width="100" alt="" />
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/1_set_mode.png" height="100" alt="" />
 
 **- Remove the black.**
 <img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/2_remove_background.png" width="200" alt="" />
