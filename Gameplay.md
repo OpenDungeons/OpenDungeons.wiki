@@ -19,7 +19,7 @@ The Map editor button and map editing is described [[here|MapEditing]].
 
 The Replays menu will permit you to watch previous games played both in skirmish and in in multiplayer. You can simply select one of the gameplay and click start. For now, there is no quick move forward or backward functionality there, you'll just have to watch it until advanced boredom, and press Escape to quit.
 
-__NOTYET__ The Campaign mode doesn't exist yet. Support for this will come once all the in-game functionalities are more or less known and most of it implemented.
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/todo.png" align="left" alt="" /> The Campaign mode doesn't exist yet. Support for this will come once all the in-game functionalities are more or less known and most of it implemented.
 
 Minor details out of the way, let's focus on the main gameplay.
 
@@ -35,7 +35,7 @@ When joining a game, you will have to type your avatar name and the IP of the ma
 Hosting a game and skirmish are sharing the map selection window sequence.
 This window will show you a list of available maps on the left and info on the given selection on the right.
 
-__NOTYET__ A small map preview will also be displayed later.
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/todo.png" align="left" alt="" /> A small map preview will also be displayed later.
 A small description and the number of available players starting location (aka seats or player slots) are indicated.
 
 #### The seat selection window
