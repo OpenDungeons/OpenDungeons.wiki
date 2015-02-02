@@ -18,4 +18,4 @@ Currently in OD, we're using it to apply texture normals and diffuse on models.
 You can have a look at the official documentation here:
 http://www.ogre3d.org/tikiwiki/tiki-index.php?page=RT+Shader+System
 
-More on it once it is better fixed in the code.
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/todo.png" alt="" align="left" /> Some sample code on how materials are used should be added here.
