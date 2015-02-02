@@ -1,6 +1,6 @@
 # Research Tree
 
-__NOTYET__ No Research tree in 0.4.9
+http://opendungeons.sourceforge.net/wiki/doku.php?id=the_paths No Research tree in 0.4.9
 
 Planned for 0.5.0:
 The Research tree is a window telling you what unlocked skills are available.
@@ -13,5 +13,3 @@ The darker rows show research difficulty tiers (3 or 4 ? i think we only have en
 First row is free and pre-unlocked, since they are the most basic and essential rooms, we should block the research button to the condition of having a library
 You need to research at least 1 item to proceed to a lower row of the same branch (Path)
 Overall you could research all items of the low and medium tier for versatility or rush to the end of the highest tier and get some heavy firepower if you are faster than your opponents, or research everything on the same level if you feel god-like
-
-__TODO__ Decide about this: http://opendungeons.sourceforge.net/wiki/doku.php?id=the_paths
