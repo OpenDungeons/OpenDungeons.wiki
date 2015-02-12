@@ -1,5 +1,8 @@
 # Gameplay
 
+This page is describing the game play according to the 0.5.0 version.
+On 0.4.9, spells aren't available for instance, and workers do spawn automatically from the temple.
+
 ## Game objectives
 
  The current state of the game is an pre-Alpha, many things are being corrected and even more added. We appreciate any feedback from our players, you can direct it to our forums.
@@ -70,7 +73,12 @@ Once you have filled all the Seats, and clicked on start game. The real thing wi
 When playing, you will have a starting view on your temple, the Core room that is representing your authority.
 You can consider you a loser if it is destroyed so protect it fiercely!
 
-Kobolds workers will spawn from your temple and those will be able to dig dirt and shape it to later create rooms. Those little weaklings will also turn ground tiles connected to your temple into claimed tiles, which are nicely shaped with nice and damp slippery stones with your color in their middle.
+Kobolds or Dwarf workers are the only creatures that spread your evil or light influence by claiming tiles of your color on reachable grounds.
+
+The 'Summon Worker' Spell will spawn them when on your ground (may it be your temple or already claimed tiles) and those will be able to dig dirt and shape it to later create rooms.
+As every spells, this will cost mana, and the more tiles you have claimed, the more mana you get, and the more workers you can summon.
+
+Those little weaklings will also turn ground tiles connected to your temple into claimed tiles, which are nicely shaped with nice and damp slippery stones with your color in their middle.
 
 ### The main GUI
 The GUI will tell you how much gold and mana you have on the top-left border of the screen.
@@ -80,6 +88,8 @@ Your objectives will be shown on the bottom-right part of the screen.
 The bottom-left part of the screen will be the most interesting one...
 
 #### Creatures/ Rooms / Traps
+
+See the [[Rooms|Rooms]] page.
 
 ##### Creatures
 Depending on your faction, the set of available creatures will differ. Yet, there are two types of creatures, Workers and Fighters.
