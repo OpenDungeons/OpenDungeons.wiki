@@ -1,6 +1,6 @@
 # Spells
 
-<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/todo.png" align="left" alt="" /> No spells in 0.4.9
+_Note:_ No spells in 0.4.9
 
 Spells available in 0.5.0:
 
