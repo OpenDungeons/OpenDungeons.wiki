@@ -11,7 +11,7 @@
 - Map creation/Modding
   - [[Map Editing how-to|MapEditing]]  
   - [[Mod creature data|CreaturesData]] 
-  - [How to create models](http://forum.freegamedev.net/viewtopic.php?f=38&t=4984)  
+  - [[How to create models|How-to-import-models-in-OD]]
   - [[How to make an icon|How-to-make-an-icon-in-OD-style]]  
 
 - Development
