@@ -8,8 +8,8 @@ http://www.ogre3d.org/tikiwiki/tiki-index.php?page=OgreXmlConverter
 
 The Blender Ogre exporter has to be put into the addon folder inside your Blender folder or you can install it over the addon menu. The addon needs to be enabled.
 
-Then click on the Ogre check box in the top bar. This makes a couple of options available in other panels. In the scene panel you can set the path to the OgreXmlConverter. 
-<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/models_howto/export_instructions" alt="" /><p />
+Then click on the Ogre check box in the top bar. This makes a couple of options available in other panels. In the scene panel you can set the path to the OgreXmlConverter. <p />
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/models_howto/export_instructions.jpg" alt="" /><p />
 
 
 Name your model and mesh (object and mesh datablocks), the material and textures.
