@@ -7,41 +7,42 @@ For instance, go to http://game-icons.net, and select your favourite one. I sele
 
 The icon there are in white with a black background. The goal is to turn the black part into a transparent background, and turn the white part into some red-metallic looking stuff.
 
-<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/divided-spiral.png" alt="Sample Icon" height="100" />
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/icon_howto/bird-twitter.png" alt="Sample Icon" height="100" />
 
 __**- In The Gimp:**__
 
 **- Make sure the icon is in the right color mode (Select RGB).**
-<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/1_set_mode.png" height="100" alt="" />
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/icon_howto/1_set_mode.png" alt="" height="100" />
 
 **- Remove the black.**
-<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/2_remove_background.png" width="200" alt="" />
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/icon_howto/2_remove_background.png" alt="" width="200" />
 Select _‘Colors’ -> ‘Color to Alpha’_. In the new window, there is a color picker. Select the black color in it, and then select ok on the main Color to alpha window.
 
 This will remove the black background without breaking the white outline. (We’re lucky, any other color than white would not have worked the same.)
 
 
 **- Create a new transparent layer**
-<img src="https://github.com/OpenDungeons/OpenDungeons/wiki/images/3_new_transparent_layer.png" width="200" alt="" />
 Either through the _‘Layer’_ menu or with the icon in layer window usually on the right. Make sure to select _‘Transparency’_ in the new layer options.
 
 
 **- Select a metallic-stony-like enough texture**  
 _(preferably with an open or compatible license like CC by SA 3.0 or CC by 3.0)._
 
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/icon_howto/3_rock_texture.png" alt="" height="100" align="left" />
 For simplification purpose, I’ve been using the Rockc.png texture provided in the _‘materials/textures’_ folder.
 
 Open it with the gimp and scale it to have the same size than the icon image. (_‘Image’ -> ‘Scale image’_)
 
 **- Copy the image onto the icon’s upper layer.**
-<img src="https://github.com/OpenDungeons/OpenDungeons/wiki/images/5_layer_options.png" width="200" alt="" />
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/icon_howto/4_layer_options.png" alt="" width="200" />
 
 Set the upper layer mode to _‘Multiply’_ so that only white part of the lower layer will painted.
 I’ve set the opacity of the upper layer to ~50% as it is looking better.
  
 
 **- Adjust the light/saturation to obtain a greyish while slightly red result.**
-<img src="https://github.com/OpenDungeons/OpenDungeons/wiki/images/6_brightness.png" width="200" alt="" />
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/icon_howto/5_brightness.png" alt="" width="200" />
+<img src="https://github.com/OpenDungeons/OpenDungeons/wiki/images/5_brightness.png" width="200" alt="" />
 
 **- Merge the two layers and duplicate it**
 
@@ -50,12 +51,12 @@ Once you’re happy with the result, right-click on the upper layer and select _
 Then, click on the duplicate option below. You now have twice identical layers.
 
 **- Create the shadow**
-<img src="https://github.com/OpenDungeons/OpenDungeons/wiki/images/7_shadow.png" width="200" alt="" />
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/icon_howto/6_shadow.png" alt="" width="200" />
 
 Select the lower layer, and then _‘Colors’ -> ‘Invert’_.
 
-Then, select the Move tool (TODO) and move the upper layer to obtain a south-east project shadow.
-<img src="https://github.com/OpenDungeons/OpenDungeons/wiki/images/8_shadow2.png" width="200" alt="" />
+Then, select the Move tool (<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/icon_howto/7_move_tool.png" alt="" />) and move the upper layer to obtain a south-east project shadow.
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/icon_howto/8_shadow2.png" alt="" width="200" />
 
 Then make sure the layer size is reset to the image size: _‘Layer’ -> ‘Layer to image size’_. This will prevent weird stuff when later resizing.
 
