@@ -8,7 +8,7 @@ Based on [[How to compile on Ubuntu]].
 
 Install build tools and libs available from main distribution repository with
 
-`sudo zypper in gcc-c++ cmake subversion libexpat-devel freetype-devel openal-soft-devel libopenal1`
+`sudo zypper in gcc-c++ cmake git libexpat-devel freetype-devel openal-soft-devel libopenal1`
 
 We need the [games build service repository](https://en.opensuse.org/Games).
 Browse [http://download.opensuse.org/repositories/games](http://download.opensuse.org/repositories/games) and look for your distribution version. Then add the corresponding repo with
