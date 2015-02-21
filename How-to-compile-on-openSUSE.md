@@ -51,6 +51,7 @@ To compile, use
 `make -j<cores>`
 
 where `<cores>` is the number of CPU cores of your system, or event this plus one, e.g. `make -j3` for a two core system.
+If you do not know the number of cores, just use two, i.e. `make -j2`.
 Now wait for the build to complete.
 
 ##Editing of the configuration file
