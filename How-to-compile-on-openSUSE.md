@@ -10,14 +10,14 @@ Install build tools and libs available from main distribution repository with
 
 `sudo zypper in gcc-c++ cmake subversion libexpat-devel freetype-devel openal-soft-devel libopenal1`
 
-We need the games build service respository.
+We need the [games build service repository](https://en.opensuse.org/Games).
 Browse [http://download.opensuse.org/repositories/games](http://download.opensuse.org/repositories/games) and look for your distribution version. Then add the corresponding repo with
 
-`sudo zypper ar http://download.opensuse.org/repositories/games/openSUSE_<VER>/ "OpenSUSE Games"`
+`sudo zypper ar http://download.opensuse.org/repositories/games/openSUSE_<VER>/ "OpenSUSE Games" && sudo zypper ref`
 
 e.g.
 
-`sudo zypper ar http://download.opensuse.org/repositories/games/openSUSE_Factory/ "OpenSUSE Games"`
+`sudo zypper ar http://download.opensuse.org/repositories/games/openSUSE_Factory/ "OpenSUSE Games" && sudo zypper ref`
 
 Now install needed packages from the repository with
 
