@@ -35,21 +35,3 @@ The current dependencies used for any OS are:
   * Boost (same version than the one used by Ogre)
   * SFML - Version 2.x
   * OpenAL (Required by SFML)
-
-- Included in the repository (in `dependencies/`):
-  * AngelScript
-  * TinyGetText
-
-###Linux
-
-None in particular.
-
-###Windows
-
-- Included in the repository (in `dependencies/`):
-  * pthread is needed for Windows only.
-
-
-###Mac OSX
-
-<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/todo.png" alt="" />
