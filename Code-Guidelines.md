@@ -224,3 +224,175 @@ int i; //GOOD, double-slash on single line
 
 int j; /* BAD, don't use slash-asterisk on single lines */
 ```
+
+**__Optimization__**
+
+This part covers code optimization related aspects. A good general collection of optimizations including graphs of time measurements can be found there: [[http://www.tantalon.com/pete/cppopt/main.htm|C++ Optimization Strategies and Techniques]] (it goes far beyond the needs of the OpenDungeons code).
+
+A helpful tool is [[http://cppcheck.sourceforge.net/|Cppcheck]]. It analyzes source code for possible bugs and optimizations, like unused variables, scope optimizations, const correctness, obsolete functions, post/prefix increments, and so on. Once in a while we let it analyze the code and fix the stuff it finds. But if you follow these guidelines while coding it won't find much.
+
+**__When and where to declare variables or include?__**
+  * If you __need__ it __now__ and __here__!
+  *__Not__ if you only __think__ you'll need it __later__!
+
+This has the simple reason that you will most likely forget about it and declare/include something else (either because you simply didn't remember or because you had a better idea that doesn't need your declaration/inclusion anymore) - and then you have dead code laying around.
+
+Variables are declared directly before the needed place! Not 100 lines above or even in another file. Simple reasons: maybe the code has a conditional return in between declaration and usage. You would always declare the variable but not always need it (CPU time and memory, especially on non-trivial variables like class instances). It's also more likely to forget about it if you make bigger changes to a code block using that variable. You won't forget about it if it's directly in sight.
+
+Try to put as few includes into headers as possible! If you need an include in the cpp file put it in the cpp file, not in the corresponding header. Use forward declarations where possible. Don't include just-in-case! Reason: Build time.
+
+**__Prefix increment__**
+In most cases __prefix__ in- and decrementing should happen. Especially in loops. This has the simple reason that with postfix the CPU needs to copy and store the old value while it doesn't need so with prefix. In a simple for-loop with one million loops this can easily make a difference of 0.5 to 1 seconds (more complex data types that have an overloaded ++ operator even have a much higher impact on performance).
+
+```c++
+++i; // best practice
+i++; // ONLY where not possible the other way round.
+```
+
+**__Function calls in loop conditions__**
+Short answer: __No__! Long answer: __Only__ if the code logic requires (and this is only if the condition is not constant over the time of the loop).
+
+```c++
+// BAD, getSize() is called on EVERY pass
+for(int i = 0; i &lt; getSize(); ++i)
+{
+    // code that is not changing the return value of getSize()
+}
+
+// GOOD, getSize() is called only ONCE
+for(int i = 0, loopLength = getSize(); i < loopLength; ++i)
+{
+    // code that is not changing the return value of getSize()
+}
+```
+
+**__References and const correctness__**
+
+Use const references for objects where possible, no need to copy things that are only read.
+
+```c++
+// BAD, unnecessary copy of text value
+void doSomeStuff(std::string text)
+{
+    // Code that only reads from text
+}
+
+// Good, text is not copied by value, but by reference.
+void doSomeStuff(const std::string& text)
+{
+    // Code that only reads from text
+}
+```
+
+**__Getters and Setters__**
+In classes, use public getter and setter methods to get and set private (or protected) properties. These are also the only ones where the above style guidelines should be ignored:
+
+__Getters and setters are inline, referenced and const-correct one-liners that completly go into the header.__ Only more complex getters and setters are handled like "normal" functions (separate declaration and implementation, not inline).
+
+```c++
+// some header file
+public:
+    inline const std::string& getName() const
+    { return name; }
+
+    inline void setName(const std::string& newName)
+    { name = newName; }
+
+private:
+    std:string name;
+```
+
+**__Temporary variables__**
+If possible avoid temporary variables. Reason: No need for using memory and CPU time for something that isn't really needed. A temporary variable is only useful if it is needed often in the ''same scope'' and gives more control over the code than without it: for example if the temporary variable helps to avoid always the same function call.
+
+```c++
+/* BAD, tempFoo is only needed once,
+ * no reason to use it here
+ */
+int tempFoo = 3 * getSomeValue();
+someFunction(tempFoo);
+
+/* GOOD, the calculation is only needed once,
+ * So no reason to use a temp variable
+ */
+someFunction(3 * getSomeValue());
+
+/* GOOD, the calculation is needed often,
+ * so here it is useful to use a temporary
+ * variable
+ */
+int tempFoo = 3 * getSomeValue();
+someFunctionOne(tempFoo);
+someFunctionTwo(tempFoo);
+someFunctionThree(tempFoo);
+```
+
+**__Initialization vs. Assignment (and where to do it)__**
+Short answer: __Use direct initialization__, if possible, __in the scope where needed__, this reduces possibly unneeded creations of variables! It's also faster than declaring and assigning in two separate steps. Additionally it makes the code more readable.
+
+```c++
+/* BAD, foo is ALWAYS created
+ * BAD, declaring and assigning is slower */
+int foo;
+foo = getSize();
+if(someCondition)
+{
+    someFunctionOne(foo);
+    someFunctionTwo(foo);
+    someFunctionThree(foo);
+}
+
+/* GOOD, foo is only created if needed,
+ * GOOD, direct initialization is faster */
+if(someCondition)
+{
+    int foo = getSize();
+    someFunctionOne(foo);
+    someFunctionTwo(foo);
+    someFunctionThree(foo);
+}
+```
+
+**__Conditional assignments (inline-if-else)__**
+If a single assignment depends on a condition, use the "?:" inline conditional. It makes the code shorter and easier to read if correctly indented, most compilers also generate shorter assembly code with these. This can avoid bugs, too (accidentally wrong variable in if or else block, with inline conditionals however you only need to type it once, which greatly lowers the possibility of a typo).</p>
+
+```c++
+// BAD
+int a, s;
+if(conditionForA)
+{
+    a = foo;
+}
+else
+{
+    a = bar;
+    /* s = bar <- this could have been a bug
+     * if you accidentally assigned to s instead of a
+     */
+}
+
+// GOOD
+int a, s;
+a = (conditionForA) ? foo //true
+    : bar;                //false
+```
+
+**__Initialization lists__**
+__Use them__! Reason: Performance (as so often: no internal temp variable needs to be created by the program).</p>
+
+```c++
+// BAD
+Foo::Foo(int bar)
+{
+    a = "";
+    b = 0;
+    c = bar;
+}
+
+// GOOD
+Foo::Foo(int bar) :
+    a(""), // N.B.: std::string don't actually need to be initialized to an empty value. This is just for the example.
+    b(0),
+    c(bar)
+{}
+```
