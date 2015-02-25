@@ -12,7 +12,7 @@ Here are some examples:
 
 ```c++
 // GOOD, C++
-//If possible, use singleton classes instead of global definitions.
+//Except constand, avoid creating global variables and singleton classes.
 #include <iostream>
 
 static_cast<int>(someOtherType);
@@ -23,6 +23,9 @@ static_cast<int>(someOtherType);
 
 (int)someOtherType;
 ```
+The project is using making use of the new features in the C++11 standard, however some C++11 features should not be used due to a lack of support in some compilers:
+* Thread library (Use SFML or boost instead)
+* String conversion functions (std::to_string, std::stof etc..)
 
 Every code file should have a doxygen compatible comment at the beginning holding some basic information about the file, followed by the copyright statement.
 
@@ -69,7 +72,7 @@ This part covers code style related aspects.
 
 ### Indentation
 
-The indentation of code relative to its parent should always be **four spaces**. And pay attention to **not use tabulators**!
+The indentation of code relative to its parent should always be **four spaces**. Make sure to **not use tabulators**.
 
 They are interpreted differently in different text programs: if your IDE is set to Tab = 4 spaces, the IDE of someone else could be set to e.g. 2 or 8 spaces.
 
@@ -82,7 +85,7 @@ bool function()
 
 ### Spacing
 
-Short answer: **Spaces** around operators and after inline semicolons and commas, **No spaces** around brackets of any kind.
+**Spaces** around operators and after inline semicolons and commas, **No spaces** around brackets of any kind.
 
 ```c++
 int x = 0;
@@ -108,7 +111,7 @@ Type *somePointer; // wrong
 
 We use **Unix-style line endings (LF, "\n").**
 
-If you use Windows make sure the line endings won't be messed up when you push a commit. The .gitignore file should take care of that when using git but you never know.
+If you use Windows make sure the line endings won't be messed up when you push a commit. The .gitignore file should take care of that when using git.
 
 ### Line length
 
@@ -140,7 +143,7 @@ Try to __avoid__ empty lines that contain spaces (trailing spaces). Modern IDEs 
 void someFunction()
 {
     int foo;
-    // the next line is BAD!
+    // the next line is BAD.
 ____
     int bar;
 }
@@ -159,9 +162,9 @@ unsigned bar;     // BAD
 
 In general the coders should try to make the code very readable and understandable. There are two ways of achieving this:
   * Give good, intuitive and auto-explaining names to functions, variables, ...
-  * Further explanations go into [[http://www.stack.nl/~dimitri/doxygen/|doxygen]] compatible comments __before__ the code that needs explanation.
+  * Further explanations go into [doxygen](http://www.stack.nl/~dimitri/doxygen/) compatible comments __before__ the code that needs explanation.
 
-Documentation is done in the headers, not in the code!
+Documentation is done in the headers, not in the code.
 
 To make it easier to distinguish between different types of code (variable, function, class, ...) the different code parts have different naming schemes which are described in the following.
 
@@ -227,9 +230,9 @@ int j; /* BAD, don't use slash-asterisk on single lines */
 
 **__Optimization__**
 
-This part covers code optimization related aspects. A good general collection of optimizations including graphs of time measurements can be found there: [[http://www.tantalon.com/pete/cppopt/main.htm|C++ Optimization Strategies and Techniques]] (it goes far beyond the needs of the OpenDungeons code).
+This part covers code optimization related aspects. A good general collection of optimizations including graphs of time measurements can be found [here](http://www.tantalon.com/pete/cppopt/main.htm|C++ Optimization Strategies and Techniques). (it goes far beyond the needs of the OpenDungeons code).
 
-A helpful tool is [[http://cppcheck.sourceforge.net/|Cppcheck]]. It analyzes source code for possible bugs and optimizations, like unused variables, scope optimizations, const correctness, obsolete functions, post/prefix increments, and so on. Once in a while we let it analyze the code and fix the stuff it finds. But if you follow these guidelines while coding it won't find much.
+A helpful tool is [Cppcheck](http://cppcheck.sourceforge.net/). It analyzes source code for possible bugs and optimizations, like unused variables, scope optimizations, const correctness, obsolete functions, post/prefix increments, and so on. Once in a while we let it analyze the code and fix the stuff it finds. But if you follow these guidelines while coding it won't find much.
 
 **__When and where to declare variables or include?__**
   * If you __need__ it __now__ and __here__!
@@ -237,9 +240,9 @@ A helpful tool is [[http://cppcheck.sourceforge.net/|Cppcheck]]. It analyzes sou
 
 This has the simple reason that you will most likely forget about it and declare/include something else (either because you simply didn't remember or because you had a better idea that doesn't need your declaration/inclusion anymore) - and then you have dead code laying around.
 
-Variables are declared directly before the needed place! Not 100 lines above or even in another file. Simple reasons: maybe the code has a conditional return in between declaration and usage. You would always declare the variable but not always need it (CPU time and memory, especially on non-trivial variables like class instances). It's also more likely to forget about it if you make bigger changes to a code block using that variable. You won't forget about it if it's directly in sight.
+Variables should declared as close as possible to where they are used. This makes it clear what the variable is used for, and when it's used.
 
-Try to put as few includes into headers as possible! If you need an include in the cpp file put it in the cpp file, not in the corresponding header. Use forward declarations where possible. Don't include just-in-case! Reason: Build time.
+Try to put as few includes into headers as possible. If it's needed only in the cpp file put it in the cpp file, not in the corresponding header. Use forward declarations where possible. Don't include just-in-case, as every included header adds to the build time.
 
 **__Prefix increment__**
 In most cases __prefix__ in- and decrementing should happen. Especially in loops. This has the simple reason that with postfix the CPU needs to copy and store the old value while it doesn't need so with prefix. In a simple for-loop with one million loops this can easily make a difference of 0.5 to 1 seconds (more complex data types that have an overloaded ++ operator even have a much higher impact on performance).
@@ -250,7 +253,7 @@ i++; // ONLY where not possible the other way round.
 ```
 
 **__Function calls in loop conditions__**
-Short answer: __No__! Long answer: __Only__ if the code logic requires (and this is only if the condition is not constant over the time of the loop).
+__Only__ if the code logic requires (and this is only if the condition is not constant over the time of the loop). Prefer using C++11 foreach loops or iterators when possible.
 
 ```c++
 // BAD, getSize() is called on EVERY pass
@@ -268,7 +271,7 @@ for(int i = 0, loopLength = getSize(); i < loopLength; ++i)
 
 **__References and const correctness__**
 
-Use const references for objects where possible, no need to copy things that are only read.
+Use const references for larger objects where the argument is not intended to be copied.
 
 ```c++
 // BAD, unnecessary copy of text value
@@ -354,7 +357,7 @@ if(someCondition)
 ```
 
 **__Conditional assignments (inline-if-else)__**
-If a single assignment depends on a condition, use the "?:" inline conditional. It makes the code shorter and easier to read if correctly indented, most compilers also generate shorter assembly code with these. This can avoid bugs, too (accidentally wrong variable in if or else block, with inline conditionals however you only need to type it once, which greatly lowers the possibility of a typo).</p>
+If a single assignment depends on a condition, the "?:" inline conditional can be used. It makes the code shorter and easier to read if correctly indented, most compilers also generate shorter assembly code with these. This can avoid bugs, too (accidentally wrong variable in if or else block, with inline conditionals however you only need to type it once, which greatly lowers the possibility of a typo).</p>
 
 ```c++
 // BAD
@@ -378,7 +381,7 @@ a = (conditionForA) ? foo //true
 ```
 
 **__Initialization lists__**
-__Use them__! Reason: Performance (as so often: no internal temp variable needs to be created by the program).</p>
+Prefer initializing variables in the initializing list when possible, as this avoids calling the constructor more than once.</p>
 
 ```c++
 // BAD
