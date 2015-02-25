@@ -49,7 +49,7 @@ Don't include everything only because you could need it in the far future, inste
 
 ```c++
 // this file's header
-#include "ThisFile.h"</pre>
+#include "ThisFile.h"
 
 // project headers
 #include "MyFileA.h"
