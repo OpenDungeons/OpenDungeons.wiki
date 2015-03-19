@@ -47,6 +47,7 @@ Now to the good part, how to properly use it, this will import the whole animati
 Now you got one animation in, want to know something good? as the skeleton is already joined to the 3d model, any other mocap you import following the explained process will instantly be applied to your model without any other change (erase the new imported skeleton and keep the one you modified, the new animation is saved regardless), you can switch imported animations easily, to do that, open "Dope sheet" mode into a blender window, in the combox, switch from "Dope sheet" to "Action editor", a new combox will appear, in there you can switch all imported mocap animations. Only used animations will be saved when you exit blender, the rest are lost. With this you can easily prepare all animations you need for a given game model or perhaps the whole uncut animation is what you needed; that is a matter of what you are using it for.
 
 An example of a model i animated using this way:
+
 http://youtu.be/LQRmZQU2yW0
 
 Room to improve: you can add more bones to the initial ones, since mocap doesnt include fingers, mouth or eyes animations, it depends on how detailed you want the final result, you may also want to smooth animations with the graph editor.
