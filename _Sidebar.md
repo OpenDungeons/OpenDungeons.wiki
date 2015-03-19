@@ -12,6 +12,7 @@
   - [[Map Editing how-to|MapEditing]]  
   - [[Mod creature data|CreaturesData]] 
   - [[How to create models|How-to-import-models-in-OD]]
+  - [[Motion Capture Guide]]
   - [[How to make an icon|How-to-make-an-icon-in-OD-style]]  
 
 - Development
