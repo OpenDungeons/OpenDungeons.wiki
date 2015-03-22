@@ -32,7 +32,7 @@ Steps:
 - Now you can save it.
 * Special cases: "the dummy is not looking towards me" hit rotation mode, use X Y sliders until it does (Warning! the programmer swapped them, X works over Y and vice-verse, that made me crazy for a bit); if that doesnt work, desist on that mocap file, the programmer never finished how to fix a certain kind of rotation, its useless, believe me.
 
-<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/motioncapture/3png" align="left" alt="" />
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/motioncapture/3.png" align="left" alt="" />
 
 
 Next: Blender
