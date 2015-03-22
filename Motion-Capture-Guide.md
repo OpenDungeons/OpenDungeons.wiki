@@ -16,23 +16,24 @@ Special actions are more scarce, so you will only find a few files of swordmansh
 
 So, you liked "120_03 - Mickey cast spell" mocap (being folder 120 one of the most cartoony and interesting), next is copying it somewhere else to preserve the originals, maybe now its a good time to create some new folders to categorize all the actions you need; i created "walk, run, attack, death, emotions, dance and idle" to fill as you process the files.
 Going back to 120-03, install Bvhacker, its old and not maintaned anymore but has almost all needed options; open mocap file and it will show something like this:
-# link image 1
+
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/motioncapture/1.png" align="left" alt="" />
 
 
 Steps:
 - Prepare-> Set T position (if your models have a starting T position, if not, avoid)
 - Hit "XYZ" button, or individually to clamp the mocap to the axis, "Y" clamping is a must or else the animation will fail later at Blender; Warning, Y clamping will mess up certain animations, you may need to use Y slider to fine tune those without clamping it. This will made the animation dummy be half buried into the ground.
 
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/motioncapture/2.png" align="left" alt="" />
 
-# link image 2
 
 - Hit 1/2 Sample button until FPS counter is near 30.0 fps, the mocap has too much animation information, this will cut it to a good size; less than 30 will make the animation choppy and jumping.
 - Hack-> straighten neck may be needed in some cases, it depends of your 3D model
 - Now you can save it.
 * Special cases: "the dummy is not looking towards me" hit rotation mode, use X Y sliders until it does (Warning! the programmer swapped them, X works over Y and vice-verse, that made me crazy for a bit); if that doesnt work, desist on that mocap file, the programmer never finished how to fix a certain kind of rotation, its useless, believe me.
 
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/motioncapture/3png" align="left" alt="" />
 
-# link image 3
 
 Next: Blender
 Here you have a decision to make, use the skeleton that will be imported or re-target to your own bones, i strongly recomend using the imported skeleton so i wont explain re-targeting which is more time consuming and complex.
