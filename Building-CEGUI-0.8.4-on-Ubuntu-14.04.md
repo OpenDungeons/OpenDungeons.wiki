@@ -11,4 +11,5 @@ This is tested with Ubuntu 14.04, but should work with 14.10 and 15.04
 * Write
 `make`
 (do `make -j4` if you have more than 4 cores since this process is a bit slow)
+* Write
 `sudo make install`
