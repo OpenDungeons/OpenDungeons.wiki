@@ -20,6 +20,7 @@
   - [[How to compile|Compile]]
   - [[Code guidelines]]
   - [Report bugs](https://github.com/OpenDungeons/OpenDungeons/issues)
+  - [[Frequently Asked Questions|FAQ]]
   - [[Team guidelines|TeamGuidelines]]
   - [[The material system|Ogre-Material-system]] 
   - [[Some technical info about the code|CodeArchAndPhilosophy]]
