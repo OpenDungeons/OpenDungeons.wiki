@@ -16,7 +16,7 @@ The missions goals will vary but killing all of your enemies is the most common 
 ## Main menu
 
 When starting OpenDungeons, you will be able to choose between Skirmish, Multiplayer, Replays, Map editor and Quit.
-For obvious, we shall not (yet) insult your intelligence and won't be speaking of the obscure functionality hidden behind the Quit button.
+For obvious reasons, we shall not (yet) insult your intelligence and won't be speaking of the obscure functionality hidden behind the Quit button.
 
 The Map editor button and map editing is described [[here|MapEditing]].
 
@@ -58,14 +58,19 @@ Once you have filled all the Seats, and clicked on start game. The real thing wi
 | Action | Keyboard | Mouse |
 |--------|----------|-------|
 | Move around | WASD or arrows | - |
-| Rotate | A/E | - |
-| Zoom in/out | Home/end | Mouse wheel |
+| Rotate | Q/E | - |
+| Zoom in/out | Home/End | Mouse wheel |
 | Tilt view | Page down/up | - |
+| Switch between predefined views | V | - |
 | Select a tile / Grab an item / Grab a creature | - | Left Click |
 | Drop a creature / Slap a creature | - | Right Click |
 | Move back to your temple | T | - |
 | Chat | Enter | - |
 | Take a screenshot | PrintScreen | - |
+| Toggle the objectives window | F3 | - |
+| Toggle the research window | F4 | - |
+| Save the game | F5 | - |
+| Toggle the in-game menu | F10 | - |
 | Toggle debug info | F11 | - |
 | Open/Close dev console | F12 | - |
 
