@@ -263,6 +263,7 @@ In the dos prompt:
 To help CMake find easily SFML, create an environment variable: `SFML_ROOT=C:/devMinGW/SFML-2.1/build/inst`
 
 ### OpenAL
+Where to download: http://sourceforge.net/projects/openal-soft/files/openal-soft/  
 Open CMake gui and change (first, we compile in release mode):  
 Where the source code is: `C:/devMinGW/openal-soft-1.15.1`  
 Where the libraries will be built: `C:/devMinGW/openal-soft-1.15.1/build/rel`  
