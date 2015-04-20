@@ -252,7 +252,7 @@ Then, we compile in Debug mode:
 Where the source code is: `C:/devMinGW/SFML-2.1`  
 Where the libraries will be built: `C:/devMinGW/SFML-2.1/build/dbg`  
 Click on `Configure` and choose `MinGW Makefile`  
-`CMAKE_BUILD_TYPE = Debug''  
+`CMAKE_BUILD_TYPE = Debug`  
 `CMAKE_INSTALL_PREFIX = C:/devMinGW/SFML-2.1/build/inst`  
 Click on `Configure`, and then on `Generate`.
 
