@@ -235,6 +235,7 @@ In the dos prompt:
 To help CMake find easily CEGUI, create an environment variable: `CEGUIDIR=C:/devMinGW/cegui-0.8.3/build/inst`
 
 ### SFML
+You can download the latest stable version here: http://www.sfml-dev.org/files/SFML-2.2-sources.zip
 Open CMake gui and change (first, we compile in release mode)  
 Where the source code: `C:/devMinGW/SFML-2.1`  
 Where the libraries will be built: `C:/devMinGW/SFML-2.1/build/rel`  
