@@ -43,7 +43,8 @@ Once it is downloaded, unzip it in: `C:\devMinGW\ogredeps`
 
 Open CMake GUI and change (first, we compile in release mode)  
 Where the source code is: `C:/devMinGW/ogredeps`  
-Where the libraries will be built: `C:/devMinGW/ogredeps/build/rel`  
+Where the libraries will be built: `C:/devMinGW/ogredeps/build/rel`
+
 Click `Configure` and choose `MinGW Makefile`.  
 `CMAKE_BUILD_TYPE = Release`  
 `CMAKE_INSTALL_PREFIX = C:/devMinGW/ogredeps/build/inst`  
@@ -70,6 +71,7 @@ In the dos prompt:
 ### Ogre
 Open tortoise hg and click on: `File` -> `Clone a repository`  
 Source: `https://bitbucket.org/sinbad/ogre/ -u v1-9`  
+or download the repository 1.9 branch: https://bitbucket.org/sinbad/ogre/get/v1-9-0.zip  
 Destination: `C:/devMinGW/ogre`
 
 Then, click on the `Clone` button
@@ -79,7 +81,7 @@ Where the libraries will be built: `C:/devMinGW/ogre/build/rel`
 Click on ''Configure'' and choose `MinGW Makefile`.  
 `CMAKE_BUILD_TYPE = Release`  
 `CMAKE_INSTALL_PREFIX = C:/devMinGW/ogre/build/sdk`  
-`OGRE_DEPENDENCIES_DIR = C:/devMinGW/ogredeps/build/inst`
+`OGRE_DEPENDENCIES_DIR = C:/devMinGW/ogredeps/build/inst`  
 uncheck `OGRE_BUILD_RENDERSYSTEM_D3D11` (there are header problems with MinGW)  
 uncheck `OGRE_BUILD_RENDERSYSTEM_D3D9`  
 Click on `Configure`, and then on `Generate`.
@@ -133,7 +135,7 @@ uncheck `CEGUI_BUILD_EFFECTS11` (DirectX11)
 Click on `Configure`, and then on `Generate`.
 
 In the dos prompt:  
-`cd C:/devMinGW/ogre/build/rel`  
+`cd C:/devMinGW/cegui-deps-0.8.x-src/build/rel`  
 `mingw32-make`
 
 Then, we compile in Debug mode:  
@@ -146,7 +148,7 @@ uncheck `CEGUI_BUILD_EFFECTS11` (DirectX11)
 Click on `Configure`, and then on `Generate`.
 
 In the dos prompt:  
-`cd C:/devMinGW/ogre/build/dbg`  
+`cd C:/devMinGW/cegui-deps-0.8.x-src/build/dbg`  
 `mingw32-make`
 
 Unfortunately, make install doesn't exists with CEGUI dependencies. Thus, you have to copy manually the dependencies (and merge debug and release):  
@@ -162,13 +164,13 @@ Unzip it in: `C:/devMinGW/cegui-0.8.3`
 The sources doesn't compile with MinGW as I write this howto. To fix it, open `CMakeLists.txt`:  
 `C:\devMinGW\cegui-0.8.3\cegui\src\CMakeLists.txt`
 
-First Problem (Windows Specific): `ld.exe cannot find -lDbgHelp`  
+First Problem (Windows Specific and fixed in cegui 0.8.4): `ld.exe cannot find -lDbgHelp`  
 Fix: Open file `CMakeLists.txt` in `cegui-0.8.3/cegui/src/` and on line(78) change:  
 `cegui_target_link_libraries(${CEGUI_TARGET_NAME} winmm debug DbgHelp)`  
 To:  
 `cegui_target_link_libraries(${CEGUI_TARGET_NAME} ${CMAKE_DL_LIBS})`
 
-Second Problem (Windows Specific): `undefined reference to 'timeGetTime'`  
+Second Problem (Windows Specific and fixed in cegui 0.8.4): `undefined reference to 'timeGetTime'`  
 Fix: Edit file `C:\devMinGW\cegui-0.8.3\cegui\src\SimpleTimer.cpp` by changing:  
 line 30 : `#if defined(__WIN32__) || defined(_WIN32)`  
 To :  
@@ -197,10 +199,11 @@ uncheck `CEGUI_SAMPLES_ENABLED`
 check `CEGUI_BUILD_RENDERER_OPENGL`  
 check `CEGUI_BUILD_XMLPARSER_EXPAT`  
 check `CEGUI_HAS_FREETYPE`  
+check `CEGUI_BUILD_IMAGECODEC_SILLY` if not already done.  
 Click on `Configure`, and then on `Generate`.
 
 In the dos prompt:  
-`cd C:/devMinGW/ogre/build/dbg`  
+`cd C:/devMinGW/ogre/build/rel`  
 `mingw32-make install`
 
 Then, we compile in Debug mode:  
@@ -222,6 +225,7 @@ uncheck `CEGUI_SAMPLES_ENABLED`
 check `CEGUI_BUILD_RENDERER_OPENGL`  
 check `CEGUI_BUILD_XMLPARSER_EXPAT`  
 check `CEGUI_HAS_FREETYPE`  
+check `CEGUI_BUILD_IMAGECODEC_SILLY` if not already done.  
 Click on `Configure`, and then on `Generate`.
 
 In the dos prompt:  
