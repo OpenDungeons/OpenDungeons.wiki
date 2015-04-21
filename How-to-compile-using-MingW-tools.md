@@ -84,6 +84,8 @@ Click on ''Configure'' and choose `MinGW Makefile`.
 `OGRE_DEPENDENCIES_DIR = C:/devMinGW/ogredeps/build/inst`  
 uncheck `OGRE_BUILD_RENDERSYSTEM_D3D11` (there are header problems with MinGW)  
 uncheck `OGRE_BUILD_RENDERSYSTEM_D3D9`  
+Make sure the option `OGRE_BUILD_COMPONENT_OVERLAY` is available and checked.
+If not, then add all the freetype include and (static) library path and filenames and click on `Configure` again.  
 Click on `Configure`, and then on `Generate`.
 
 In the dos prompt:  
@@ -99,6 +101,8 @@ Click on `Configure` and choose `MinGW Makefile`.
 `OGRE_DEPENDENCIES_DIR = C:/devMinGW/ogredeps/build/inst`  
 uncheck `OGRE_BUILD_RENDERSYSTEM_D3D11` (there are header problems with MinGW)  
 uncheck `OGRE_BUILD_RENDERSYSTEM_D3D9`  
+Make sure the option `OGRE_BUILD_COMPONENT_OVERLAY` is available and checked.
+If not, then add all the freetype include and (static) library path and filenames and click on `Configure` again.  
 Click on `Configure`, and then on `Generate`.  
 
 In the dos prompt:  
@@ -312,7 +316,7 @@ There, you can change from release or debug as you wish:
 Click on `Configure`, and then on `Generate`.
 
 In the dos prompt:  
-`cd C:/devMinGW/openal-soft-1.15.1/build/dbg`  
+`cd C:/devMinGW/openal-soft-1.15.1/build/rel`  
 `mingw32-make`
 
 Edit `plugins.cfg` and `plugins_d.cfg`:
