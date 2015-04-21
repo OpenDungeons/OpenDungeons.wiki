@@ -2,7 +2,7 @@ Under windows, Ogre 1.9 is not downloadable as a library at the time I'm writing
 That's why we will download all the sources and compile everything.
 
 __Tools required :__
-  * CMake gui: http://www.cmake.org/cmake/resources/software.html
+  * CMake gui (Version 3.0 minimum): http://www.cmake.org/cmake/resources/software.html
   * Tortoise HG (for Ogre): http://tortoisehg.bitbucket.org/
   * GIT Gui (for OD sources)
   * DirectX SDK (needed to compile Ogre): http://www.microsoft.com/en-us/download/details.aspx?id=6812
