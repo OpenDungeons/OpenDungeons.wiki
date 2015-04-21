@@ -86,6 +86,7 @@ uncheck `OGRE_BUILD_RENDERSYSTEM_D3D11` (there are header problems with MinGW)
 uncheck `OGRE_BUILD_RENDERSYSTEM_D3D9`  
 Make sure the option `OGRE_BUILD_COMPONENT_OVERLAY` is available and checked.
 If not, then add all the freetype include and (static) library path and filenames and click on `Configure` again.  
+Make also sure to provide the freeimage include directory and (static - *.a) release and debug library location. Other Ogre won't be able to use png files.  
 Click on `Configure`, and then on `Generate`.
 
 In the dos prompt:  
@@ -103,6 +104,7 @@ uncheck `OGRE_BUILD_RENDERSYSTEM_D3D11` (there are header problems with MinGW)
 uncheck `OGRE_BUILD_RENDERSYSTEM_D3D9`  
 Make sure the option `OGRE_BUILD_COMPONENT_OVERLAY` is available and checked.
 If not, then add all the freetype include and (static) library path and filenames and click on `Configure` again.  
+Make also sure to provide the freeimage include directory and (static - *.a) release and debug library location. Other Ogre won't be able to use png files.  
 Click on `Configure`, and then on `Generate`.  
 
 In the dos prompt:  
