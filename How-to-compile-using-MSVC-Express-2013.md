@@ -103,13 +103,13 @@ They will be in: `C:\devMSVS\cegui-deps-0.8.x-src\build\dependencies`
 Go to: http://cegui.org.uk/download  
 Download CEGUI 0.8.3 (zip or tgz as you prefer)
 Unzip it in: `C:/devMSVS/cegui-0.8.3`
-With Visual Studio 2013, to use std::min/std::max, you need to include <algorithm>. That's not done in CEGUI 8.3. That's why you need to change in files:
+With Visual Studio 2013, to use std::min/std::max, you need to include `<algorithm>`. That's not done in CEGUI 8.3. That's why you need to change in files:
 - cegui/include/CEGUI/String.h
 - cegui/src/Colour.cpp
 At the beginning of both files, you need to add
-#include <algorithm>
+#include `<algorithm>`
 
-Note that at the time I'm writing, cegui 8.4 is available and I don't know if changing the files is also needed.
+Note that at the time I'm writing, cegui 8.4 is available and I don't know if changing the files is still needed.
 
 Then, you can open CMake gui and change:  
 Where the source code is: `C:/devMSVS/cegui-0.8.3`  
@@ -127,7 +127,6 @@ uncheck `CEGUI_SAMPLES_USE_DIRECT3D11`
 uncheck `CEGUI_SAMPLES_USE_DIRECT3D10`  
 uncheck `CEGUI_SAMPLES_USE_DIRECT3D9`  
 uncheck `CEGUI_SAMPLES_ENABLED`  
-check `CEGUI_BUILD_RENDERER_OPENGL`  
 check `CEGUI_BUILD_XMLPARSER_EXPAT`  
 check `CEGUI_HAS_FREETYPE`  
 Click on `Configure` again then `Build`.
