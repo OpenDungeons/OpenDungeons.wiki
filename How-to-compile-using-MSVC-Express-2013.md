@@ -107,7 +107,7 @@ With Visual Studio 2013, to use std::min/std::max, you need to include `<algorit
 - cegui/include/CEGUI/String.h
 - cegui/src/Colour.cpp
 At the beginning of both files, you need to add
-#include `<algorithm>`
+`#include <algorithm>`
 
 Note that at the time I'm writing, cegui 8.4 is available and I don't know if changing the files is still needed.
 
