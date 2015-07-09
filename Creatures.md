@@ -25,9 +25,24 @@ Remember that those creatures are also the most greedy, lazy, famish among the c
 Hence, workers creatures will need a bed in the dormitory, some chicken from the hatchery and gold on each pay day to stay with you.
 They will even start to get angry when they cross the path of another minion they don't like. If they are sufficiently unhappy, they may want to leave your dungeon through the portal they came from, or even become rogue and attack their former mates.
 
-**TODO:** Add creatures mood icons & explanation.
+### Creatures mood icons
+When creatures lack of something, an icon above their head will tell you what. Here is the signification of each icon.
 
-### Keepers
+<img src="https://raw.githubusercontent.com/OpenDungeons/OpenDungeons/development/materials/textures/CreatureHungry.png" alt="" /> __Hungry:__ The creature needs to get food from the Hatchery.
+
+<img src="https://raw.githubusercontent.com/OpenDungeons/OpenDungeons/development/materials/textures/CreatureSleepy.png" alt="" /> __Sleepy:__ The creature needs some rest in his bed, within the Dormitory.
+
+<img src="https://raw.githubusercontent.com/OpenDungeons/OpenDungeons/development/materials/textures/CreaturePaid.png" alt="" /> __Pay Day:__ The creature wants his wage and is surely going to get it.
+
+<img src="https://raw.githubusercontent.com/OpenDungeons/OpenDungeons/development/materials/textures/CreatureAngry.png" alt="" /> __Angry:__ The creature is angry and needs something to calm down, (like being paid, a bed, ...). Note that a creature can become angry because he lost too much HP and crossed the path of a minion he dislikes.
+
+<img src="https://raw.githubusercontent.com/OpenDungeons/OpenDungeons/development/materials/textures/CreatureFurious.png" alt="" /> __Pay Day:__ The creature is really furious. If things keep on that way for it, it will leave your team.
+
+<img src="https://raw.githubusercontent.com/OpenDungeons/OpenDungeons/development/materials/textures/CreatureLeaving.png" alt="" /> __Leaving:__ Too late, the creature is leaving your dungeon. If you prevent it from doing exactly that, it will become feral and start attacking your own minions.
+
+<img src="https://raw.githubusercontent.com/OpenDungeons/OpenDungeons/development/materials/textures/CreatureKO.png" alt="" /> __KO:__ The creature isn't dead, no, it's a game. It went to a better world, it kicked the bucket, it is off the twig, ...
+
+### Keepers creatures
 
 #### Tier I
 
