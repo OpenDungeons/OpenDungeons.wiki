@@ -1,5 +1,7 @@
 # How to export models from Blender and into OpenDungeons
 
+See also: [[3D-Modelling-guidelines]]
+
 ## Export from Blender to Ogre
 
 Download and install the Ogre exporter and the OgreXmlConverter:
