@@ -11,7 +11,8 @@
 - Map creation/Modding
   - [[Map Editing how-to|MapEditing]]  
   - [[Mod creature data|CreaturesData]] 
-  - [[How to create models|How-to-import-models-in-OD]]
+  - [[Exporting Blender models|How-to-import-models-in-OD]]
+  - [[3D Modelling Guidelines|3D-Modelling-guidelines]]
   - [[Motion Capture Guide]]
   - [[How to make an icon|How-to-make-an-icon-in-OD-style]]  
 
