@@ -83,7 +83,7 @@ material SpiderBedWeb
 
 **Tricks:**
 - Blender has a "Decimator" modifier that lowers the poly count of any model without affecting too much the overall shape.
-- If the model is a creature that uses weapons you need to see this tutorial so the weapon can be upgraded or swapped: [[How-to-import-models-in-OD]]
+- If the model is a creature that uses weapons you need to see this tutorial so the weapon can be upgraded or swapped: [[Exporting Blender models|How-to-import-models-in-OD]]
 - Its possible to make normal maps from a texture using a plugin for Photoshop (Nvidia normal map filter) Gimp also has its own normal map creator plugin.
 
-Once all is done, it has to be exported as instructed here: [[How-to-import-models-in-OD]]
+Once all is done, it has to be exported as instructed here: [[Exporting Blender models|How-to-import-models-in-OD]]
