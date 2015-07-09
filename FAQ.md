@@ -12,7 +12,7 @@ OpenDungeons is free of charge, but it is also free as in free speech, which mea
 
 ### How can I get the game?
 
-The simplest way is to download our latest stable release from our [[SourceForge project page|https://sourceforge.net/projects/opendungeons]].
+The simplest way is to download our latest stable release from our [[TuxFamily download page|http://download.tuxfamily.org/opendungeons/]].
 You will find both Windows (32-bit) and Linux (32-bit and 64-bit). Please contact us if those binary releases do not work on your Windows or Linux system.
 
 For Linux users, you may also find the game packaged in your distribution's official repositories ([[Mageia|http://mageia.madb.org/package/show/name/opendungeons]]), in third-party repositories ([[PlayDeb|http://www.playdeb.net/game/OpenDungeons]]) or in the awesome [[Lutris gaming platform|http://lutris.net/games/opendungeons]].
