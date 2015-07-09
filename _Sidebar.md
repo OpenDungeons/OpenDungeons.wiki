@@ -21,6 +21,6 @@
   - [[Code guidelines]]
   - [Report bugs](https://github.com/OpenDungeons/OpenDungeons/issues)
   - [[Frequently Asked Questions|FAQ]]
-  - [[Team guidelines|TeamGuidelines]]
-  - [[The material system|Ogre-Material-system]] 
+  - [[The material system|Ogre-Material-system]]
+  - [[TuxFamily hosting]]
   - [[Some technical info about the code|CodeArchAndPhilosophy]]
