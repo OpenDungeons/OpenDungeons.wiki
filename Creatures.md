@@ -34,7 +34,7 @@ When creatures lack of something, an icon above their head will tell you what. H
 
 <img src="https://raw.githubusercontent.com/OpenDungeons/OpenDungeons/development/materials/textures/CreaturePaid.png" alt="" /> __Pay Day:__ The creature wants his wage and is surely going to get it.
 
-<img src="https://raw.githubusercontent.com/OpenDungeons/OpenDungeons/development/materials/textures/CreatureAngry.png" alt="" /> __Angry:__ The creature is angry and needs something to calm down, (like being paid, a bed, ...). Note that a creature can become angry because he lost too much HP and crossed the path of a minion he dislikes.
+<img src="https://raw.githubusercontent.com/OpenDungeons/OpenDungeons/development/materials/textures/CreatureAngry.png" alt="" /> __Angry:__ The creature is angry and needs something to calm down, (like being paid, a bed, ...). Note that a creature can become angry because he lost too much HP or crossed the path of a minion he dislikes.
 
 <img src="https://raw.githubusercontent.com/OpenDungeons/OpenDungeons/development/materials/textures/CreatureFurious.png" alt="" /> __Furious:__ The creature is really furious. If things keep on that way for it, it will leave your team.
 
