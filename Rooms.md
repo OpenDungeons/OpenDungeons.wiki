@@ -19,7 +19,7 @@ The Training Hall will let your creature train up to the level 10. You can drop 
 *Note:* The Workshop was named the Forge in 0.4.9/0.5.0.
 
 <img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/rooms/room_library.png" alt="" /> __Training Hall:__ *(200 Gold per tile)*  
-The Library will let your creature research new technology according to the selection made in the[[research-tree|Research Tree]]. You can drop a creature to force it to do some research. Note that some creatures are too dumb to research anything.
+The Library will let your creature research new technology according to the selection made in the [[Research Tree|Research-Tree]]. You can drop a creature to force it to do some research. Note that some creatures are too dumb to research anything.
 
 <img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/rooms/room_crypt.png" alt="" /> __Crypt:__ *(225 Gold per tile)*  
 Once you have a Crypt, your workers will start gathering dead creatures and put them there. If you manage to gather enough corpse, a nice? surprise will happen.
