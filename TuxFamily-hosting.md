@@ -20,3 +20,17 @@ TF provides detailed statistics about our download repository, so that we can re
 * **Upload**: Connect to ftp.tuxfamily.org with your favourite FTP client and your TuxFamily credentials (provided you have been granted write access to the FTP server by project maintainers).  
 Then simply drag and drop the files you want to upload in the corresponding folders.  
 Please remember to check before uploading that we are not too close to the size limit of the repository. This can be done through the TF panel.
+
+## Available services
+
+The following are services that TF can provide us as a free software project:
+* Websites
+* MySQL or PostgreSQL databases
+* Git, Mercurial, SVN or CVS repositories
+* Mailing lists
+* Mail domains
+* Download repositories (we currently have one)
+* Domain names
+* Cron jobs
+
+Moreover, TF also proposes [hosting of multiplayer game servers](http://faq.tuxfamily.org/Games/En), provided the games are officially packaged in Debian, or a third-party Debian package is provided for their hosting VMs.
