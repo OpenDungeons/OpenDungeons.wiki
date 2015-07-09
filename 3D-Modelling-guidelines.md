@@ -83,4 +83,6 @@ https://github.com/OpenDungeons/OpenDungeons/wiki/How-to-import-models-in-OD
 - Its possible to make normal maps from a texture using a plugging for Photoshop (Nvidia normal map filter) Gimp also has its own normap map creator plugging.
 
 
+Once all is done, it has to be exported as instructed here:
+https://github.com/OpenDungeons/OpenDungeons/wiki/How-to-import-models-in-OD
 
