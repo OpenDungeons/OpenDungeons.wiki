@@ -2,7 +2,7 @@
 
 _Note:_ No spells in 0.4.9
 
-## Spells available in 0.5.0:
+## Spells available since 0.5.0:
 
 <img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/spells/spell_summonworkers.png" alt="" /> __Summon Workers:__ *(Variable cost)*  
 Spawns workers through this spell with a mana cost exponentially higher according to the ones already available.
@@ -10,7 +10,7 @@ Spawns workers through this spell with a mana cost exponentially higher accordin
 <img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/spells/spell_calltowar.png" alt="" /> __Call To War:__ *(6000 Mana)*  
 This spell will ask all your fighter creatures to go at one given location. The location must be reachable. Creatures won't go there if it's payday. ;)
 
-## Spells available in 0.6.0:
+## Spells available since 0.6.0:
 
 <img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/spells/spell_heal.png" alt="" /> __Heal:__ *(4500 Mana per creatures)*  
 Heal every own-team creatures in the selected tiles. The creatures will slowly regen HP for a few seconds.
