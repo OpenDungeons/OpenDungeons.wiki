@@ -8,8 +8,8 @@ OpenDungeons is an open source, real time strategy game sharing game elements wi
 | [[Gameplay|Gameplay]] | [[Mod creature data|CreaturesData]] | [[How to compile|Compile]] |
 | [[Creatures]] | [[Exporting Blender models|How-to-import-models-in-OD]] | [[Code guidelines]] |
 | [[Rooms]] | [[3D Modelling Guidelines]] | [Report bugs](https://github.com/OpenDungeons/OpenDungeons/issues) | 
-| [[Rooms]] | [[Motion Capture Guide]] | [[Frequently Asked Questions|FAQ]] | 
-| [[Spells]] | [[How to make an icon|How-to-make-an-icon-in-OD-style]] | [[The material system|Ogre-Material-system]] |
-| [[Research Tree]] |   | [[TuxFamily hosting]] |
+| [[Spells]] | [[Motion Capture Guide]] | [[Frequently Asked Questions|FAQ]] | 
+| [[Research Tree]] | [[How to make an icon|How-to-make-an-icon-in-OD-style]] | [[The material system|Ogre-Material-system]] |
+|  |   | [[TuxFamily hosting]] |
 |   |   | [[Some technical info about the code|CodeArchAndPhilosophy]] |
 |   |   |  |
