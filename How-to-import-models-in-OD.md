@@ -1,6 +1,6 @@
 # How to export models from Blender and into OpenDungeons
 
-See also: [[3D-Modelling-guidelines]]
+See also: [[3D Modelling Guidelines|3D-Modelling-guidelines]]
 
 ## Export from Blender to Ogre
 
