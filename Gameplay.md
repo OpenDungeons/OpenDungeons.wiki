@@ -70,6 +70,7 @@ Once you have filled all the Seats, and clicked on start game. The real thing wi
 | Toggle the objectives window | F3 | - |
 | Toggle the research window | F4 | - |
 | Save the game | F5 | - |
+| Toggle keeper hand / Tile selector view | F9 | - |
 | Toggle the in-game menu | F10 | - |
 | Toggle debug info | F11 | - |
 | Open/Close dev console | F12 | - |
