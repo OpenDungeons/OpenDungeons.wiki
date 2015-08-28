@@ -111,13 +111,13 @@ Type *somePointer; // wrong
 
 We use **Unix-style line endings (LF, "\n").**
 
-If you use Windows make sure the line endings won't be messed up when you push a commit. The .gitignore file should take care of that when using git.
+If you use Windows make sure the line endings won't be messed up when you push a commit. The .gitattributes file should take care of that when using git.
 
 ### Line length
 
-The code logic should make long lines unnecessary in the first place. If it's inevitable then try to make a line break **around 80 characters*** (including indentation). But it's OK if you sometimes exceed it by some characters (no need to break line because of two characters).
+The code logic should make long lines unnecessary in the first place. If it's inevitable then try to make a line break **around 80 characters** (including indentation). But it's OK if you sometimes exceed it by some characters (no need to break line because of two characters).
 
-The new line should **always be after** associated code and **always before** operators (because the operators are associated with their following operands). The new lines are indented relatively to their parent line with either single or double indentations, depending on the type of expression: **Single** indentation on **simple** expressions and **double indent** on loops and similar types of code that have its own indented code block. Reason: emphasize the difference between the long line and the wrapped code.
+The new line should **always be after** associated code and **always before** operators (because the operators are associated with their following operands). The new lines are indented relatively to their parent line with either single or double indentations, depending on the type of expression: **Single** indentation on **simple** expressions and **double indent** on loops and similar types of code that have their own indented code block. Reason: emphasize the difference between the long line and the wrapped code.
 
 ```c++
 aVeryLongFunctionNameWithALotOfParameters(int parameterA, int parameterB,
@@ -130,9 +130,9 @@ if(parameterA == 4 || parameterB == 4 || parameterC == 4 || parameterD == 4
 }
 ```
 
-**__Trailing spaces (spaces in empty lines)__**
+### Trailing spaces
 
-Try to __avoid__ empty lines that contain spaces (trailing spaces). Modern IDEs set indentations automatically but some don't remove them if the line isn't used at all.
+Try to __avoid__ empty lines that contain spaces, or unnecessary spaces at the end of code lines (trailing spaces). Modern IDEs set indentations automatically but some don't remove them if the line isn't used at all.
 
 ```c++
 /* This example uses the underscore _ to demonstrate the spaces
@@ -142,14 +142,15 @@ Try to __avoid__ empty lines that contain spaces (trailing spaces). Modern IDEs 
 
 void someFunction()
 {
-    int foo;
-    // the next line is BAD.
+    // the next line is BAD due to trailing spaces at the end of a statement.
+    int foo;__
+    // the next line is BAD due to trailing spaces in an empty line.
 ____
     int bar;
 }
 ```
 
-**__unsigned vs. unsigned int__**
+### unsigned vs. unsigned int
 
 Use the full type ''unsigned int''. While both do exactly the same, there are also other unsigned types like ''unsigned char'' that explicitly need their base type. So out of consistency and clarity the full type should be used.
 
@@ -158,7 +159,7 @@ unsigned int foo; // GOOD
 unsigned bar;     // BAD
 ```
 
-**__Naming, comments and documentation__**
+### Naming, comments and documentation
 
 In general the coders should try to make the code very readable and understandable. There are two ways of achieving this:
   * Give good, intuitive and auto-explaining names to functions, variables, ...
@@ -183,30 +184,32 @@ std::string convertToUppercase(std::string strToConvert)
 }
 ```
 
-**__File names__**
+#### File names
 
 Files are named like the class they contain.
 
 Examples: ''MyCoolClass.cpp'', ''MyCoolClass.h''
 
-**__Class names__**
+#### Class names
 
 __CamelCase__. First letter uppercase, every new word begins uppercase. The Name should contain nouns (because classes are used to create ''objects'').
 
 Examples: ''MyCoolClass''
 
-**__Function Names__**
+#### Function names
 
 __camelCase__. First letter lowercase, every new word begins uppercase. The name should contain a verb and optionally a noun (functions ''do'' something to something)
 
 Examples: ''doSomeStuff()'', ''createCreature()''
 
-**__Variables__**
+#### Variable names
+
 __camelCase__. First letter lowercase, every new word begins uppercase.
 
 Examples: ''speed'', ''sourceLocation'', ''goldDigged''
 
-**__Comments__**
+#### Comments
+
 For single line comments use the double-slash, for multi-line comments use the slash-asterisk notation. If possible or appropriate make the comments doxygen compatible.
 
 ```c++
@@ -217,7 +220,7 @@ int i = 0;
 ++i;
 --i;
 
-int i; //GOOD, double-slash on single line
+int i; // GOOD, double-slash on single line
 
 // Other kind of
 // multiline comment
@@ -228,23 +231,25 @@ int i; //GOOD, double-slash on single line
 int j; /* BAD, don't use slash-asterisk on single lines */
 ```
 
-**__Optimization__**
+## Optimization
 
-This part covers code optimization related aspects. A good general collection of optimizations including graphs of time measurements can be found [here](http://www.tantalon.com/pete/cppopt/main.htm|C++ Optimization Strategies and Techniques). (it goes far beyond the needs of the OpenDungeons code).
+This part covers code optimization related aspects. A good general collection of optimizations including graphs of time measurements can be found [here](http://www.tantalon.com/pete/cppopt/main.htm|C++ Optimization Strategies and Techniques) (it goes far beyond the needs of the OpenDungeons code).
 
 A helpful tool is [Cppcheck](http://cppcheck.sourceforge.net/). It analyzes source code for possible bugs and optimizations, like unused variables, scope optimizations, const correctness, obsolete functions, post/prefix increments, and so on. Once in a while we let it analyze the code and fix the stuff it finds. But if you follow these guidelines while coding it won't find much.
 
-**__When and where to declare variables or include?__**
-  * If you __need__ it __now__ and __here__!
-  *__Not__ if you only __think__ you'll need it __later__!
+### When and where to declare variables or include?
+
+* If you __need__ it __now__ and __here__!
+* __Not__ if you only __think__ you'll need it __later__!
 
 This has the simple reason that you will most likely forget about it and declare/include something else (either because you simply didn't remember or because you had a better idea that doesn't need your declaration/inclusion anymore) - and then you have dead code laying around.
 
-Variables should declared as close as possible to where they are used. This makes it clear what the variable is used for, and when it's used.
+Variables should be declared as close as possible to where they are used. This makes it clear what the variable is used for, and when it's used.
 
 Try to put as few includes into headers as possible. If it's needed only in the cpp file put it in the cpp file, not in the corresponding header. Use forward declarations where possible. Don't include just-in-case, as every included header adds to the build time.
 
-**__Prefix increment__**
+### Prefix increment
+
 In most cases __prefix__ in- and decrementing should happen. Especially in loops. This has the simple reason that with postfix the CPU needs to copy and store the old value while it doesn't need so with prefix. In a simple for-loop with one million loops this can easily make a difference of 0.5 to 1 seconds (more complex data types that have an overloaded ++ operator even have a much higher impact on performance).
 
 ```c++
@@ -252,7 +257,8 @@ In most cases __prefix__ in- and decrementing should happen. Especially in loops
 i++; // ONLY where not possible the other way round.
 ```
 
-**__Function calls in loop conditions__**
+### Function calls in loop conditions
+
 __Only__ if the code logic requires (and this is only if the condition is not constant over the time of the loop). Prefer using C++11 foreach loops or iterators when possible.
 
 ```c++
@@ -269,7 +275,7 @@ for(int i = 0, loopLength = getSize(); i < loopLength; ++i)
 }
 ```
 
-**__References and const correctness__**
+### References and const correctness
 
 Use const references for larger objects where the argument is not intended to be copied.
 
@@ -287,7 +293,7 @@ void doSomeStuff(const std::string& text)
 }
 ```
 
-**__Getters and Setters__**
+### Getters and Setters
 In classes, use public getter and setter methods to get and set private (or protected) properties. These are also the only ones where the above style guidelines should be ignored:
 
 __Getters and setters are inline, referenced and const-correct one-liners that completly go into the header.__ Only more complex getters and setters are handled like "normal" functions (separate declaration and implementation, not inline).
@@ -305,7 +311,8 @@ private:
     std:string name;
 ```
 
-**__Temporary variables__**
+### Temporary variables
+
 If possible avoid temporary variables. Reason: No need for using memory and CPU time for something that isn't really needed. A temporary variable is only useful if it is needed often in the ''same scope'' and gives more control over the code than without it: for example if the temporary variable helps to avoid always the same function call.
 
 ```c++
@@ -330,7 +337,8 @@ someFunctionTwo(tempFoo);
 someFunctionThree(tempFoo);
 ```
 
-**__Initialization vs. Assignment (and where to do it)__**
+### Initialization vs. Assignment (and where to do it)
+
 Short answer: __Use direct initialization__, if possible, __in the scope where needed__, this reduces possibly unneeded creations of variables! It's also faster than declaring and assigning in two separate steps. Additionally it makes the code more readable.
 
 ```c++
@@ -356,8 +364,9 @@ if(someCondition)
 }
 ```
 
-**__Conditional assignments (inline-if-else)__**
-If a single assignment depends on a condition, the "?:" inline conditional can be used. It makes the code shorter and easier to read if correctly indented, most compilers also generate shorter assembly code with these. This can avoid bugs, too (accidentally wrong variable in if or else block, with inline conditionals however you only need to type it once, which greatly lowers the possibility of a typo).</p>
+### Conditional assignments (inline-if-else)
+
+If a single assignment depends on a condition, the "?:" inline conditional can be used. It makes the code shorter and easier to read if correctly indented, most compilers also generate shorter assembly code with these. This can avoid bugs, too (accidentally using the wrong variable in if or else block, with inline conditionals however you only need to type it once, which greatly lowers the possibility of a typo).
 
 ```c++
 // BAD
@@ -380,8 +389,9 @@ a = (conditionForA) ? foo //true
     : bar;                //false
 ```
 
-**__Initialization lists__**
-Prefer initializing variables in the initializing list when possible, as this avoids calling the constructor more than once.</p>
+### Initialization lists
+
+Prefer initializing variables in the initializing list when possible, as this avoids calling the constructor more than once.
 
 ```c++
 // BAD
