@@ -18,7 +18,7 @@ The Workshop will let your creature craft traps you will have previously placed 
 <img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/rooms/room_traininghall.png" alt="" /> __Training Hall:__ *(175 Gold per tile)*  
 The Training Hall will let your creature train up to the level 10. You can drop a creature there to force it to train.  
 
-<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/rooms/room_library.png" alt="" /> __Training Hall:__ *(200 Gold per tile)*  
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/rooms/room_library.png" alt="" /> __Library:__ *(200 Gold per tile)*  
 The Library will let your creature research new technology according to the selection made in the [[Research Tree|Research-Tree]]. You can drop a creature to force it to do some research. Note that some creatures are too dumb to research anything.
 
 <img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/rooms/room_crypt.png" alt="" /> __Crypt:__ *(225 Gold per tile)*  
