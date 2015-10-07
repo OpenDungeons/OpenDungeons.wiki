@@ -159,6 +159,10 @@ unsigned int foo; // GOOD
 unsigned bar;     // BAD
 ```
 
+### int vs int32_t
+
+Also, size based integers types should be used, especially for outer API, such as return values for methods and functions. You can keep on using `int` for trivial loops (even if `size_t` is maybe a better thing) but otherwise using e.g.: `uint32_t`, `int32_t` is strongly encouraged, as it permits to ensure more architecture/platform agnostic code.
+
 ### Naming, comments and documentation
 
 In general the coders should try to make the code very readable and understandable. There are two ways of achieving this:
