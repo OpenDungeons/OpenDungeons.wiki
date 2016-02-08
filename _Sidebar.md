@@ -15,6 +15,7 @@
   - [[3D Modelling Guidelines|3D-Modelling-guidelines]]
   - [[Motion Capture Guide]]
   - [[How to make an icon|How-to-make-an-icon-in-OD-style]]  
+  - [[Making wave portals|Making-wave-portals]]
 
 - Development
   - [[How to help?|HowToHelp]]
