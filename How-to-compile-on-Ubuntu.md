@@ -20,24 +20,27 @@ In this howto, we will not compile the needed libraries. We will install the pac
 ###libfreetype
 `sudo apt-get install libfreetype6-dev`
 
+###boost
+`sudo apt-get install libboost-filesystem-dev libboost-locale-dev libboost-program-options-dev libboost-date-time-dev libboost-thread-dev libboost-system-dev`
+
 ###CEGUI
-CEGUI 0.8.3 is not available. We need to download it and compile it : <http://cegui.org.uk/download>
+CEGUI 0.8.3 is not available in the ubuntu repositories. We need to download it and compile it : <http://cegui.org.uk/download>
 
 First, download CEGUI dependencies and CEGUI sources. The current version is: 0.8.3
-untar it in: `/usr/local`  
-`cd /usr/local`  
-`sudo tar xvzf /home/user/cegui-8.3.0.tar.gz`  
+untar it in: `/some/directory`  
+`cd /some/directory`  
+`tar xvzf /path/too/cegui-8.3.0.tar.gz`  
 `cd cegui-8.3.0`  
-`sudo cmake .`
+`cmake .`
 
 Check that CEGUI_HAS_FREETYPE is set :
 `grep CEGUI_HAS_FREETYPE CMakeCache.txt`
 
 In my case, it is not (like the other freetype files). So, let's set them manually.
 
-`sudo cmake -DCEGUI_HAS_FREETYPE=ON -DFREETYPE_H_PATH_ft2build=/usr/include/freetype2/ -DFREETYPE_H_PATH_ftconfig=/usr/include/freetype2/ -DFREETYPE_LIB=/usr/lib/i386-linux-gnu/libfreetype.so .`
+`cmake -DCEGUI_HAS_FREETYPE=ON -DFREETYPE_H_PATH_ft2build=/usr/include/freetype2/ -DFREETYPE_H_PATH_ftconfig=/usr/include/freetype2/ -DFREETYPE_LIB=/usr/lib/i386-linux-gnu/libfreetype.so .`
 
-`sudo make`  
+`make`  
 `sudo make install`
 
 If you want CMake to find CEGUI, you need to set `CEGUIDIR` to the path where you installed CEGUI. In my case:
