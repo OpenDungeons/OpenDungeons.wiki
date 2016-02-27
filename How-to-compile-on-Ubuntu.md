@@ -54,8 +54,7 @@ If you want CMake to find CEGUI, you need to set `CEGUIDIR` to the path where yo
 ###And OpenDungeons itself!
 Now, we have all the needed libraries.
 
-`mkdir dev`  
-`cd dev`  
+`cd /where/you/want/to/build`  
 
 Let's get the sources (including game-data):  
 `git clone -b development https://github.com/OpenDungeons/OpenDungeons.git src-od`
