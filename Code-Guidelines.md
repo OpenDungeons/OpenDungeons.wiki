@@ -23,7 +23,7 @@ static_cast<int>(someOtherType);
 
 (int)someOtherType;
 ```
-The project is using making use of the new features in the C++11 standard, however some C++11 features should not be used due to a lack of support in some compilers:
+The project makes use of the new features in the C++11 standard, however some C++11 features should not be used due to a lack of support in some compilers:
 * Thread library (Use SFML or boost instead)
 * String conversion functions (std::to_string, std::stof etc..)
 
