@@ -47,10 +47,11 @@ After launching the game, we see:
 
 <img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/icon_howto/addCreature2.png" alt="Sample Icon" height="400" />
 
-The model is facing the screen. But it is much too big. We need to resize it. To do that, in the main menu screen, we will use a resize. We change the code addig our model:
+The model is facing the screen. But it is much too big. We need to resize it. To do that, in the main menu screen, we will use a resize. Moreover, we can set the model on the ground to compare its size with the wizard.
+We update the code adding our it:
 ```
 [RenderSceneGroup]
-AddEntity	AddCreature2	Cultist.mesh	5	-2	0.5
+AddEntity	AddCreature2	Cultist.mesh	5	-2	0
 ResizeEntity	AddCreature2	0.2	0
 [/RenderSceneGroup]
 ```
