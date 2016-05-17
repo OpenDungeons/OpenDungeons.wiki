@@ -14,6 +14,7 @@
   - [[Exporting Blender models|How-to-import-models-in-OD]]
   - [[3D Modelling Guidelines|3D-Modelling-guidelines]]
   - [[Motion Capture Guide]]
+  - [[Adding a model in the game]]
   - [[How to make an icon|How-to-make-an-icon-in-OD-style]]  
   - [[Making wave portals|Making-wave-portals]]
 
