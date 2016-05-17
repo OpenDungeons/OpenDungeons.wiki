@@ -34,7 +34,8 @@ AddEntity	AddCreature2	Cultist.mesh	5	-2	0.5
 ```
 
 If you launch the game, you should see:
-<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/icon_howto/addCreature1.png" alt="Sample Icon" height="100" />
+
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/icon_howto/addCreature1.png" alt="Sample Icon" height="400" />
 
 As we can see, the model is not facing the screen, we see its foots. We need to rotate if 90 degrees around the X axis.
 To do that, we use OgreMeshMagick:
@@ -43,7 +44,8 @@ OgreMeshMagick transform -rotate=90/1/0/0 Cultist.mesh
 ```
 
 After launching the game, we see:
-<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/icon_howto/addCreature2.png" alt="Sample Icon" height="100" />
+
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/icon_howto/addCreature2.png" alt="Sample Icon" height="400" />
 
 The model is facing the screen. But it is much too big. We need to resize it. To do that, in the main menu screen, we will use a resize. We change the code addig our model:
 ```
@@ -54,10 +56,12 @@ ResizeEntity	AddCreature2	0.2	0
 ```
 
 After launching the game, we see:
-<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/icon_howto/addCreature3.png" alt="Sample Icon" height="100" />
+
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/icon_howto/addCreature3.png" alt="Sample Icon" height="400" />
 
 That's too small now. We can play with the size until we see it correct. In our case, 0.4 seems good:
-<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/icon_howto/addCreature4.png" alt="Sample Icon" height="100" />
+
+<img src="https://raw.githubusercontent.com/wiki/OpenDungeons/OpenDungeons/images/icon_howto/addCreature4.png" alt="Sample Icon" height="400" />
 
 Now that we have a size we are happy with, we can resize the model with OgreMeshMagick:
 ```
