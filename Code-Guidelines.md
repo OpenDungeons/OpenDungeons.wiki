@@ -212,6 +212,12 @@ __camelCase__. First letter lowercase, every new word begins uppercase.
 
 Examples: ''speed'', ''sourceLocation'', ''goldDigged''
 
+#### Private variable names
+
+__mCamelCase__. First letter is m, every new word begins uppercase.
+
+Examples: ''mSpeed'', ''mSourceLocation'', ''mGoldDigged''
+
 #### Comments
 
 For single line comments use the double-slash, for multi-line comments use the slash-asterisk notation. If possible or appropriate make the comments doxygen compatible.
