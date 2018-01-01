@@ -37,6 +37,12 @@ Check that CEGUI_HAS_FREETYPE is set :
 
 In my case, it is not (like the other freetype files). So, let's set them manually.
 
+For 64 bit systems with the x86_64 architecture:
+
+`cmake -DCEGUI_HAS_FREETYPE=ON -DFREETYPE_H_PATH_ft2build=/usr/include/freetype2/ -DFREETYPE_H_PATH_ftconfig=/usr/include/freetype2/ -DFREETYPE_LIB=/usr/lib/x86_64-linux-gnu/libfreetype.so .`
+
+Alternatively, for 32 bit systems on the i386 architecture:
+
 `cmake -DCEGUI_HAS_FREETYPE=ON -DFREETYPE_H_PATH_ft2build=/usr/include/freetype2/ -DFREETYPE_H_PATH_ftconfig=/usr/include/freetype2/ -DFREETYPE_LIB=/usr/lib/i386-linux-gnu/libfreetype.so .`
 
 `make`  
