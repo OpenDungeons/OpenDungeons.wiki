@@ -14,4 +14,4 @@ This is tested with Ubuntu 14.04, but should work with 14.10 and 15.04
 * Write
 `sudo make install`
 
-(worked for me for CEGUI 0.8.7 on Ubuntu 16.04, on June 2018)
+(seems to also work for CEGUI 0.8.7 on Ubuntu 16.04 [June 2018])
