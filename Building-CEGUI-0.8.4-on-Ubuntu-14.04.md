@@ -13,3 +13,5 @@ This is tested with Ubuntu 14.04, but should work with 14.10 and 15.04
 (do `make -j4` if you have more than 4 cores since this process is a bit slow)
 * Write
 `sudo make install`
+
+(worked for me for CEGUI 0.8.7 on Ubuntu 16.04, on June 2018)
