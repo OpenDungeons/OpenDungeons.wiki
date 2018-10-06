@@ -4,12 +4,12 @@ OpenDungeons is an open source, real time strategy game sharing game elements wi
 
 | The Game  | Map creation/Modding | Development |
 | ------------- | ------------- | --------------- |
-| [[Story]]  | [[Map Editing how-to|MapEditing]] | [[How to help?|HowToHelp]] |
-| [[Gameplay|Gameplay]] | [[Mod creature data|CreaturesData]] | [[How to compile|Compile]] |
-| [[Creatures]] | [[Exporting Blender models|How-to-import-models-in-OD]] | [[Code guidelines]] |
+| [[Story]]  | [[Map Editing how-to\|MapEditing]] | [[How to help?\|HowToHelp]] |
+| [[Gameplay]] | [[Mod creature data\|CreaturesData]] | [[How to compile\|Compile]] |
+| [[Creatures]] | [[Exporting Blender models\|How-to-import-models-in-OD]] | [[Code guidelines]] |
 | [[Rooms]] | [[3D Modelling Guidelines]] | [Report bugs](https://github.com/OpenDungeons/OpenDungeons/issues) | 
-| [[Spells]] | [[Motion Capture Guide]] | [[Frequently Asked Questions|FAQ]] | 
-| [[Research Tree]] | [[Adding a model in the game]] | [[The material system|Ogre-Material-system]] |
-|  | [[How to make an icon|How-to-make-an-icon-in-OD-style]] | [[TuxFamily hosting]] |
-|   | [[Making wave portals]] | [[Some technical info about the code|CodeArchAndPhilosophy]] |
+| [[Spells]] | [[Motion Capture Guide]] | [[Frequently Asked Questions\|FAQ]] | 
+| [[Research Tree]] | [[Adding a model in the game]] | [[The material system\|Ogre-Material-system]] |
+|  | [[How to make an icon\|How-to-make-an-icon-in-OD-style]] | [[TuxFamily hosting]] |
+|   | [[Making wave portals]] | [[Some technical info about the code\|CodeArchAndPhilosophy]] |
 |   |   |  |
