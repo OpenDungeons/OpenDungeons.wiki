@@ -106,6 +106,8 @@ The fighters are all the other kind of creatures, and have each their strength, 
 In the creatures tab, the first button will permit to grab Worker (that can later be dropped on the map using the right click.) and the second one can be used to grab fighters.
 You can of course grab a creature directly on map with a left-click if you're quick enough, but it is more convenient not to seek for each ones sometimes.
 
+But its not worked with [core keeper save editor](https://gameinstants.com/what-is-core-keeper-save-editor/) for PC games.
+
 ##### Rooms
 There are three tabs shown on the bottom left part of the screen.
 The room tab will permit you to select a room and click on the dungeon to tell where you want this room built.
